@@ -306,3 +306,49 @@ External normative/reference material (for technical interpretation, *not eviden
 - Zott & Amit (2010) business model activity systems: https://doi.org/10.1016/j.lrp.2009.07.004
 
 **This technical dossier is version controlled. It is not an audited product specification, test report or compliance certificate.**
+
+
+## 16 — Execution addendum, 3 December 2026: open toolchain and laboratory presentation
+
+Discontinue Flux.ai subscription dependency; retain historical studies without treating them as verified geometry. Extend this dossier in place, preserving negative scientific findings and all existing release gates.
+
+| WP | Deliverable | Dependency | Exit evidence |
+| --- | --- | --- | --- |
+| W0 | Baseline inventory and Python/C/SCAD CI rerun | none | commit, logs, hashes, licenses |
+| W1 | Hull, Book, Cassette and horizontal comparator; equal-scale renders, sections, editable FreeCAD/Build123d solids and STEP; separate P1 fixture | W0 | dimension and material register, actual fit gaps |
+| W2 | Exact COTS MPNs, vendor drawings, camera compatibility, RAM, supply and quotes | W0 | reviewed purchase subset |
+| W3 | Python S0/S0+ demonstration, 512D/128D synthetic image pixels, supervisor, simulated probes and network faults | W0 | reproducible HTML/CSV/JSON and regression logs |
+| W4 | Independent offline EO/NIR scientific protocol, real paired capture rights, approved checkpoint and protected splits | W0, legal/science approval | approved protocol, no operational recognition deployment |
+| W5 | COTS bench, CPU/NPU, cameras, MCU, independent DC meter, thermal and isolated Ethernet | W2 | calibrated raw traces, no-PC and link-loss trials |
+| W6 | Approved offline scientific comparison; separate computational and physical claims | W4, W5 for hardware claims | independent result with uncertainty and negative outcomes |
+| W7 | KiCad low-voltage probe carrier schematic, footprints, ERC/DRC, power and fit review | W2, W5, W1 selected concept | qualified electrical sign-off; G3 HOLD until approved |
+| W8 | Environmental prototype: seals, thermal, optics, materials, bracket and qualified backup | W1, W5, W7 | first article and test reports |
+| W9 | Commercial discovery across existing six canvases | W0, parallel | actual buyer/partner evidence |
+| W10 | Manufacturing release and preseries quotation | W7–W9, G5 | signed eBOM/mBOM, STEP, drawings, Gerber/CPL, programming and EOL fixture |
+
+W1–W4 and W9 can progress concurrently. Assign mechanical, electrical, software, scientific, metrology and venture reviewers before freezing criteria. No dates or budgets committed without suppliers and lab agreement.
+
+### Presentation (25 minutes)
+
+0–3: mission, simpler rival, four-system separation. 3–8: four mechanical variants at equal scale, materials and independent P1 fixture. 8–13: Python pixel replay on identical abstract RGB-like/NIR-like inputs, DCT512 vs random128 and HTML report. 13–18: supervisor, simulated Ethernet loss, radio vs human ACK, probes and signed configuration. 18–21: encrypted evidence, restore and approved offline research protocol. 21–25: BOM, PCB HOLD, laboratory questions and stop/pivot gates.
+
+Run the existing commands in section 10 before presenting; retain failure logs if any. Refined industrial renders, fitted STEP, actual EO/NIR data and trained model adapters remain OPEN. No personal imagery or real lists in Git/CI.
+
+### Common variant and experiment acceptance
+
+For every mechanical variant record head and installed dimensions, volume, mass estimate with material density, seals, service clearance, cable bends, heat path, optical windows, RF window, bracket and backup dock. Mark measured / CAD-derived / estimated / unknown. The 100 × 150 × 30 mm target applies to A-v2, not the ROCK 5B P1 fixture.
+
+- DEM-01: fixed synthetic input hashes and deterministic matching outputs; timing separately reported.
+- DEM-02: exact 4:1 raw float32 storage ratio for 512D/128D; measure RSS separately.
+- DEM-03: expected supervisor states and traces for declared simulated faults; no real RF reliability claim.
+- DEM-04: reject tampered signed package; authorized synthetic backup restores identical plaintext digest.
+- LAB-01: document actual spectral response, synchronization uncertainty and data authorization before real offline EO/NIR research.
+- LAB-02: calibrated energy, latency and thermal evidence; preserve existing proposed gates and sealed Study 1B SCREEN/TEST.
+- LAB-03: actual fit, material and environmental test protocol; no IP claim before assembled-unit test.
+- LAB-04: full schematic, actual footprints, ERC/DRC and independent electrical review; current PCB remains placeholder.
+
+### Laboratory and release package
+
+Ask the laboratory which work it can support: optical material transmission, solar thermal load, gasket/condensation/coating, mechanical fabrication, calibrated power/temperature instrumentation or referral to qualified specialists. Request sample specifications, uncertainty, lead time, quotation and acceptance criteria. Do not assume Arkema offers electronics or biometric qualification.
+
+Release checklist: presentation PDF; four comparable renders and editable CAD/STEP; exact BOM and quote register; schematic and PCB review; Python/C source and locked environment; synthetic demo outputs; authorized offline research protocol; traceability register; secure storage and restore protocol; lab decisions; commercial hypothesis evidence; CI logs and signed release. Unproduced items remain OPEN. No fabrication order or merger implied.
